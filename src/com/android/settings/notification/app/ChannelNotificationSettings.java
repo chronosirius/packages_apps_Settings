@@ -128,6 +128,7 @@ public class ChannelNotificationSettings extends NotificationSettings {
         mControllers.add(new SoundPreferenceController(context, this,
                 mDependentFieldListener, mBackend));
         mControllers.add(new VibrationPreferenceController(context, mBackend));
+        mControllers.add(new VibrationPatternPreferenceController(context, this, mDependentFieldListener, mBackend));
         mControllers.add(new AppLinkPreferenceController(context));
         mControllers.add(new VisibilityPreferenceController(context, new LockPatternUtils(context),
                 mBackend));

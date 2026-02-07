@@ -88,6 +88,12 @@
             android:icon="@drawable/ic_volume_ringer_vibrate"
             android:title="@string/notification_vibrate_title" />
 
+        <!-- Vibration Pattern -->
+        <Preference
+            android:key="vibration_pattern"
+            android:title="@string/notification_vibration_pattern_title"
+            android:summary="@string/notification_vibration_pattern_summary" />
+
     <!-- demote -->
     <Preference
         android:key="demote"

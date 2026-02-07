@@ -9743,6 +9743,12 @@ Data usage charges may apply.</string>
     <!-- [CHAR LIMIT=180] Notification settings: vibration -->
     <string name="notification_vibrate_title">Vibration</string>
 
+    <!-- [CHAR LIMIT=180] Notification settings: vibration pattern -->
+    <string name="notification_vibration_pattern_title">Vibration pattern</string>
+
+    <!-- [CHAR LIMIT=180] Notification settings: vibration pattern summary -->
+    <string name="notification_vibration_pattern_summary">Pattern waveform</string>
+
     <!-- [CHAR LIMIT=180] Notification settings: sound -->
     <string name="notification_channel_sound_title">Sound</string>
 
